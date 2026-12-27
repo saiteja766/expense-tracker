@@ -22,6 +22,9 @@ React -> Express API (/api/expenses) -> Mongoose -> MongoDB Atlas
 
 ## Screenshots
 ![Home](screenshots/home.png)
+![Add](screenshots/add.png)
+![Update](screenshots/update.png)
+![Delete](screenshots/delete.png)
 ![Validation](screenshots/validation.png)
 
 ## Known limitations
